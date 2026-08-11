@@ -1,0 +1,32 @@
+{
+  "display_name": "Director Bridge (opencode → TauriTavern)",
+  "api_version": "1.0.0",
+  "version": "1.0.0",
+  "author": "codebuddy",
+  "description": "把 TauriTavern 当作外部导演引擎：轮询 roleplay-bus 的导演请求队列，取玩家扮演，用 generateQuietPrompt 生成旁白，回传结果。让 opencode 玩家AI 能调用 TauriTavern（含角色卡 lorebook）作为导演。",
+  "author_href": "",
+  "extensions": [],
+  "settings": [
+    {
+      "key": "bridgeUrl",
+      "type": "text",
+      "title": "队列基址",
+      "description": "roleplay-bus 导演队列地址",
+      "default": "http://127.0.0.1:31339"
+    },
+    {
+      "key": "pollIntervalMs",
+      "type": "number",
+      "title": "轮询间隔(ms)",
+      "description": "拉取导演请求的间隔",
+      "default": 1500
+    },
+    {
+      "key": "enabled",
+      "type": "checkbox",
+      "title": "启用桥接",
+      "description": "关闭则停止轮询",
+      "default": true
+    }
+  ]
+}
