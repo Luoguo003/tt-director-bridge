@@ -5,6 +5,7 @@
   "author": "codebuddy",
   "description": "把 TauriTavern 当作外部导演引擎：轮询 roleplay-bus 的导演请求队列，取玩家扮演，用 generateQuietPrompt 生成旁白，回传结果。让 opencode 玩家AI 能调用 TauriTavern（含角色卡 lorebook）作为导演。",
   "author_href": "",
+  "js": "index.js",
   "extensions": [],
   "settings": [
     {
